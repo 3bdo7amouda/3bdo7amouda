@@ -38,36 +38,7 @@ principle:  "if it's not in git, it doesn't exist"
 
 ### `02` &nbsp;what I'm good at
 
-<table>
-<tr>
-<td width="50%" valign="top">
-
-<img src="https://img.shields.io/badge/-pipelines-0d1117?style=flat-square&labelColor=22d3ee" height="14"/>&nbsp; **Delivery**<br/>
-<sub>Azure DevOps & GitHub Actions — multi-stage, multi-environment, built to be boring in production. Set up an on-prem Azure DevOps Server for 30 users from scratch.</sub>
-
-</td>
-<td width="50%" valign="top">
-
-<img src="https://img.shields.io/badge/-platform-0d1117?style=flat-square&labelColor=a78bfa" height="14"/>&nbsp; **Cloud-native**<br/>
-<sub>EKS · Helm · Argo CD on Terraform-built AWS — Git is the source of truth, IRSA for least privilege.</sub>
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-<img src="https://img.shields.io/badge/-security-0d1117?style=flat-square&labelColor=3fb950" height="14"/>&nbsp; **Shift-left**<br/>
-<sub>Fortify · SonarQube · Trivy · Gitleaks · Vault — a gate, not an afterthought. Secrets never touch the repo.</sub>
-
-</td>
-<td width="50%" valign="top">
-
-<img src="https://img.shields.io/badge/-observe-0d1117?style=flat-square&labelColor=f78166" height="14"/>&nbsp; **Visibility**<br/>
-<sub>Prometheus · Grafana · Datadog · Azure Monitor · Log Analytics — alerts before incidents.</sub>
-
-</td>
-</tr>
-</table>
+<img src="https://raw.githubusercontent.com/3bdo7amouda/3bdo7amouda/main/assets/skills.svg" width="100%" alt="kubectl get capabilities — delivery pipelines, gitops platform, infrastructure as code, devsecops gates, observability"/>
 
 <br/>
 
