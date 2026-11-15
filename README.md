@@ -1,256 +1,126 @@
-![header](https://capsule-render.vercel.app/api?type=waving&color=0:020510,40:0a0f2e,100:0d1b4b&height=280&section=header&text=ABDELRAHMAN%20HAMOUDA&fontSize=52&fontColor=00f0ff&animation=fadeIn&fontAlignY=42&desc=Cloud%20and%20DevOps%20Engineer%20-%20Automating%20the%20Future%2C%20One%20Pipeline%20at%20a%20Time&descAlignY=65&descSize=15&descColor=7ee8fa)
- 
+<!-- ─────────────────────────────  HEADER  ───────────────────────────── -->
+
 <div align="center">
- 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&duration=2500&pause=600&color=00F0FF&center=true&vCenter=true&width=800&lines=☁️+Cloud+%26+DevOps+Engineer+%7C+AWS+·+Azure+·+Kubernetes;🔄+CI%2FCD+Architect+%7C+40%25+Faster+Deployments;🔐+DevSecOps+%7C+Snyk+·+OWASP+ZAP+·+Trivy+·+Gitleaks;📡+GitOps+%7C+ArgoCD+·+Terraform+·+Helm+·+Kustomize;🌍+Open+to+Roles+in+Saudi+Arabia+%26+UAE)](https://git.io/typing-svg)
- 
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:05070d,100:0b1220&height=190&section=header&text=Abdelrahman%20Hamouda&fontSize=46&fontColor=e6edf3&fontAlignY=44&desc=DevOps%20%C2%B7%20Cloud%20%C2%B7%20Platform%20Engineering&descSize=15&descColor=58a6ff&descAlignY=70&animation=fadeIn" width="100%" alt="Abdelrahman Hamouda"/>
+
+<a href="https://github.com/3bdo7amouda"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=3000&pause=1200&color=58A6FF&center=true&vCenter=true&width=640&lines=I+build+pipelines+that+ship+safely.;Azure+DevOps+%C2%B7+AWS+EKS+%C2%B7+Terraform+%C2%B7+GitOps;Security+gates+in+every+release.;AZ-400+%C2%B7+AZ-104+%C2%B7+AWS+x3" alt="typing"/></a>
+
+<br/>
+
+<a href="https://linkedin.com/in/3bdo7amouda"><img src="https://img.shields.io/badge/LinkedIn-0d1117?style=flat-square&logo=linkedin&logoColor=58a6ff" alt="LinkedIn"/></a>&nbsp;
+<a href="mailto:abdelrahman.hamouda29@gmail.com"><img src="https://img.shields.io/badge/Email-0d1117?style=flat-square&logo=gmail&logoColor=58a6ff" alt="Email"/></a>&nbsp;
+<a href="https://credly.com/users/3bdo7amouda"><img src="https://img.shields.io/badge/Credly-0d1117?style=flat-square&logo=credly&logoColor=58a6ff" alt="Credly"/></a>&nbsp;
+<a href="https://3bdo7amouda.github.io/Landing-Page/"><img src="https://img.shields.io/badge/Portfolio-0d1117?style=flat-square&logo=googlechrome&logoColor=58a6ff" alt="Portfolio"/></a>
+
 </div>
- 
-<br>
- 
-<div align="center">
- 
-[![LinkedIn](https://img.shields.io/badge/─────%20LinkedIn%20─────-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/3bdo7amouda)
-[![Gmail](https://img.shields.io/badge/─────%20Gmail%20─────-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:abdelrahman.hamouda29@gmail.com)
-[![Portfolio](https://img.shields.io/badge/─────%20Portfolio%20─────-00EAFF?style=for-the-badge&logo=google-chrome&logoColor=0d0d0d)](https://3bdo7amouda.github.io/Landing-Page/)
-[![Credly](https://img.shields.io/badge/─────%20Credly%20─────-FF6B00?style=for-the-badge&logo=credly&logoColor=white)](https://credly.com/users/3bdo7amouda)
-[![GitHub](https://img.shields.io/badge/─────%20GitHub%20─────-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/3bdo7amouda)
- 
-</div>
- 
-<br>
- 
-![divider](https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif)
- 
-## `$ whoami`
- 
-```yaml
-┌──────────────────────────────────────────────────────────────┐
-│                                                              │
-│   name         :  Abdelrahman Hamouda                       │
-│   role         :  Cloud & DevOps Engineer                   │
-│   experience   :  1+ years  ·  Cloud-Native & DevOps        │
-│   education    :  B.Sc. Communication & Electrical Eng.     │
-│   graduated    :  June 2025                                  │
-│   location     :  Egypt  →  Targeting KSA & UAE             │
-│   status       :  Actively seeking Cloud / DevOps / SRE     │
-│                                                              │
-│   stack  :  AWS · Azure · Kubernetes · Terraform            │
-│             ArgoCD · Jenkins · Azure DevOps · DevSecOps      │
-│                                                              │
-└──────────────────────────────────────────────────────────────┘
+
+<br/>
+
+```console
+$ whoami
+abdelrahman — DevOps Engineer · Cairo, EG
+
+$ cat ./now
+Application Engineer @ LENSEC
+  ├─ Stood up on-prem Azure DevOps Server for 30 engineers + migrated collections
+  ├─ Test → UAT → Prod pipelines with Fortify & SonarQube gates
+  └─ Running microservices engines across Linux fleets
+
+$ cat ./focus
+CI/CD  ·  Kubernetes (EKS)  ·  Terraform  ·  DevSecOps  ·  Observability
 ```
- 
-![divider](https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif)
- 
-## Impact Metrics
- 
-<div align="center">
- 
-```
-╔══════════════════════════════════════════════════════════════════════╗
-║                    ⚡  KEY ACHIEVEMENTS  ⚡                         ║
-╠══════════╦═══════════════════════════════════════════════════════════╣
-║  🚀  40% ║  Reduction in deployment cycle time via CI/CD automation ║
-║  ⚡  50% ║  Decrease in manual ops through infrastructure automation ║
-║  🎯 99.9%║  System uptime through proactive monitoring & alerting   ║
-║  🔧   0s ║  Downtime deployments across production environments      ║
-║  📊  30% ║  MTTD improvement via comprehensive observability         ║
-║  🤖  95% ║  Infrastructure automation coverage                       ║
-╚══════════╩═══════════════════════════════════════════════════════════╝
-```
- 
-</div>
- 
-![divider](https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif)
- 
-## Tech Arsenal
- 
-<div align="center">
- 
-### ☁️ Cloud & Infrastructure
-![cloud](https://skillicons.dev/icons?i=aws,azure,kubernetes,docker,terraform,ansible,linux,bash&theme=dark)
- 
-### 🔄 CI/CD · Scripting · Observability
-![cicd](https://skillicons.dev/icons?i=jenkins,gitlab,github,git,python,prometheus,grafana&theme=dark)
- 
-</div>
- 
-<br>
- 
-<div align="center">
- 
-| 🌩️ Cloud & Infra | 🔄 CI/CD & GitOps | 🔒 DevSecOps | 📊 Observability |
-|:---:|:---:|:---:|:---:|
-| ![AWS](https://img.shields.io/badge/AWS-FF9900?style=flat-square&logo=amazon-aws&logoColor=white) ![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoft-azure&logoColor=white) | ![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=flat-square&logo=jenkins&logoColor=white) ![ArgoCD](https://img.shields.io/badge/ArgoCD-EF7B4D?style=flat-square&logo=argo&logoColor=white) | ![Snyk](https://img.shields.io/badge/Snyk-4C4A73?style=flat-square&logo=snyk&logoColor=white) ![OWASP](https://img.shields.io/badge/OWASP_ZAP-000?style=flat-square&logo=owasp&logoColor=white) | ![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white) ![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white) |
-| ![K8s](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white) ![OpenShift](https://img.shields.io/badge/OpenShift-EE0000?style=flat-square&logo=red-hat-open-shift&logoColor=white) | ![AzureDevOps](https://img.shields.io/badge/Azure_DevOps-0078D7?style=flat-square&logo=azure-devops&logoColor=white) ![GH_Actions](https://img.shields.io/badge/GH_Actions-2088FF?style=flat-square&logo=github-actions&logoColor=white) | ![Trivy](https://img.shields.io/badge/Trivy-1904DA?style=flat-square&logo=aqua-security&logoColor=white) ![Gitleaks](https://img.shields.io/badge/Gitleaks-181717?style=flat-square&logo=git&logoColor=white) | ![ELK](https://img.shields.io/badge/ELK_Stack-005571?style=flat-square&logo=elastic&logoColor=white) ![Datadog](https://img.shields.io/badge/Datadog-632CA6?style=flat-square&logo=datadog&logoColor=white) |
-| ![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white) ![Helm](https://img.shields.io/badge/Helm-0F1689?style=flat-square&logo=helm&logoColor=white) | ![Kustomize](https://img.shields.io/badge/Kustomize-326CE5?style=flat-square&logo=kubernetes&logoColor=white) ![Kyverno](https://img.shields.io/badge/Kyverno-2C3E78?style=flat-square&logo=kubernetes&logoColor=white) | ![SonarQube](https://img.shields.io/badge/SonarQube-4E9BCD?style=flat-square&logo=sonarqube&logoColor=white) ![CertMgr](https://img.shields.io/badge/Cert_Manager-326CE5?style=flat-square&logo=letsencrypt&logoColor=white) | ![SonarQube](https://img.shields.io/badge/SonarQube-4E9BCD?style=flat-square&logo=sonarqube&logoColor=white) ![Vault](https://img.shields.io/badge/Vault-FFEC6E?style=flat-square&logo=vault&logoColor=black) |
- 
-</div>
- 
-![divider](https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif)
- 
-## Featured Projects
- 
-<div align="center">
+
+<br/>
+
+### `>` what I do best
+
 <table>
- 
 <tr>
-<td colspan="2">
-<h3 align="center">🏆 Cloud-Native DevOps Platform — FLAGSHIP PROJECT</h3>
-<div align="center">
- 
-> End-to-end production platform running a microservices voting app on **AWS EKS** with full
-> enterprise-grade CI/CD, GitOps, DevSecOps, and observability. Multi-environment (nonprod/prod).
- 
-```
-Infrastructure  :  Terraform · AWS EKS · VPC · IAM IRSA · API Gateway · Cognito · NLB/ALB
-CI/CD           :  Azure DevOps Pipelines (Infra · Platform · CI · CD)
-GitOps          :  Argo CD · Helm · Kustomize · External Secrets · Vault
-Security        :  Gitleaks · SonarQube · Trivy · OWASP ZAP · Snyk
-Observability   :  Datadog Operator + DatadogAgent · Prometheus · Grafana
-Registry        :  Nexus · Private image pulls via ExternalSecrets + Vault
-App Stack       :  Flask (vote) · Node.js (result) · .NET (worker) · MongoDB Atlas
-```
- 
-[![View Repo](https://img.shields.io/badge/View_Repository-00EAFF?style=for-the-badge&logo=github&logoColor=0d0d0d)](https://github.com/3bdo7amouda/cloud-native-devops-platform)
-[![HCL](https://img.shields.io/badge/HCL_60%25-7B42BC?style=flat-square&logo=terraform&logoColor=white)]()
-[![Shell](https://img.shields.io/badge/Shell_9.7%25-4EAA25?style=flat-square&logo=gnu-bash&logoColor=white)]()
-[![JS](https://img.shields.io/badge/JavaScript_6.4%25-F7DF1E?style=flat-square&logo=javascript&logoColor=black)]()
-[![CSharp](https://img.shields.io/badge/C%23_6.5%25-239120?style=flat-square&logo=c-sharp&logoColor=white)]()
- 
-</div>
+<td width="50%" valign="top">
+
+**⟢ Delivery pipelines**<br/>
+<sub>Azure DevOps & GitHub Actions — multi-stage, multi-environment, built to be boring in production.</sub>
+
+</td>
+<td width="50%" valign="top">
+
+**⟢ Cloud-native platforms**<br/>
+<sub>EKS, Helm and Argo CD on Terraform-provisioned AWS — Git is the source of truth.</sub>
+
 </td>
 </tr>
- 
 <tr>
-<td width="50%">
-<h3 align="center">🎯 HiveBox — End-to-End DevOps</h3>
-<div align="center">
- 
-```
-K8s · Nginx Ingress · Valkey · ArgoCD
-Terraform Cloud · GitHub Actions
-Grafana · Prometheus · MinIO S3
-Cert-Manager · Let's Encrypt
-```
- 
-📅 Aug – Oct 2025 · 🟢 Production Grade
- 
-[![View Project](https://img.shields.io/badge/View_Project-00EAFF?style=for-the-badge&logo=github&logoColor=0d0d0d)](https://github.com/3bdo7amouda)
- 
-</div>
+<td width="50%" valign="top">
+
+**⟢ Security as a gate, not an afterthought**<br/>
+<sub>Fortify · SonarQube · Trivy · Gitleaks · Vault — shifted left into every release.</sub>
+
 </td>
-<td width="50%">
-<h3 align="center">⚙️ Ultimate CI/CD Pipeline</h3>
-<div align="center">
- 
-```
-Terraform · Ansible · Jenkins · ArgoCD
-Kubernetes · Kustomize · Kyverno
-ExternalDNS · Dependabot
-→ 40% faster · Zero downtime
-```
- 
-📅 Feb – Mar 2025 · ⚡ 40% Faster Deploys
- 
-[![View Project](https://img.shields.io/badge/View_Project-00EAFF?style=for-the-badge&logo=github&logoColor=0d0d0d)](https://github.com/3bdo7amouda)
- 
-</div>
+<td width="50%" valign="top">
+
+**⟢ Seeing everything**<br/>
+<sub>Prometheus, Grafana, Datadog, Azure Monitor — dashboards and alerts before incidents.</sub>
+
 </td>
 </tr>
- 
 </table>
-</div>
- 
-![divider](https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif)
- 
-![divider](https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif)
- 
-## 🎖️ Certifications
- 
+
+<br/>
+
+### `>` certified
+
+<p>
+<a href="https://credly.com/users/3bdo7amouda"><img src="https://img.shields.io/badge/AZ--400-DevOps_Engineer_Expert-0d1117?style=for-the-badge&logo=microsoftazure&logoColor=58a6ff&labelColor=161b22" alt="AZ-400"/></a>
+<a href="https://credly.com/users/3bdo7amouda"><img src="https://img.shields.io/badge/AZ--104-Azure_Administrator-0d1117?style=for-the-badge&logo=microsoftazure&logoColor=58a6ff&labelColor=161b22" alt="AZ-104"/></a>
+<br/>
+<a href="https://credly.com/users/3bdo7amouda"><img src="https://img.shields.io/badge/AWS-CloudOps_Administrator-0d1117?style=for-the-badge&logo=amazonwebservices&logoColor=ff9900&labelColor=161b22" alt="AWS CloudOps"/></a>
+<a href="https://credly.com/users/3bdo7amouda"><img src="https://img.shields.io/badge/AWS-Solutions_Architect-0d1117?style=for-the-badge&logo=amazonwebservices&logoColor=ff9900&labelColor=161b22" alt="AWS SAA"/></a>
+<a href="https://credly.com/users/3bdo7amouda"><img src="https://img.shields.io/badge/AWS-Cloud_Practitioner-0d1117?style=for-the-badge&logo=amazonwebservices&logoColor=ff9900&labelColor=161b22" alt="AWS CCP"/></a>
+<a href="https://credly.com/users/3bdo7amouda"><img src="https://img.shields.io/badge/Oracle-Foundation_Associate-0d1117?style=for-the-badge&logo=oracle&logoColor=f80000&labelColor=161b22" alt="Oracle"/></a>
+</p>
+
+<br/>
+
+### `>` selected work
+
+| | project | built with |
+|:-:|:--|:--|
+| ◆ | **[Cloud-Native DevSecOps Platform](https://github.com/3bdo7amouda/cloud-native-devops-platform)**<br/><sub>Microservices on EKS — infra, platform and app delivered end-to-end through Azure DevOps + GitOps.</sub> | <sub>`Terraform` `EKS` `IRSA` `Argo CD` `Helm` `Vault` `Trivy` `Datadog`</sub> |
+| ◇ | **[Ultimate CI/CD Blueprint](https://github.com/3bdo7amouda?tab=repositories)**<br/><sub>Multi-environment delivery from commit to cluster.</sub> | <sub>`Jenkins` `Nexus` `Argo CD` `Terraform` `Ansible`</sub> |
+| ◇ | **[Jenkins → GitOps](https://github.com/3bdo7amouda?tab=repositories)**<br/><sub>Spring Boot builds, quality-gated, synced to Kubernetes.</sub> | <sub>`Jenkins` `Maven` `SonarQube` `Argo CD`</sub> |
+| ◇ | **[Monitoring Stack as Code](https://github.com/3bdo7amouda?tab=repositories)**<br/><sub>One playbook, full observability across Linux servers.</sub> | <sub>`Ansible` `Prometheus` `Grafana` `Alertmanager`</sub> |
+
+<br/>
+
+### `>` stack
+
+<p align="left">
+<img src="https://skillicons.dev/icons?i=azure,aws,kubernetes,docker,terraform,ansible,githubactions,jenkins,prometheus,grafana,linux,bash,python&theme=dark&perline=13" alt="stack"/>
+</p>
+
+<br/>
+
+### `>` git log --career
+
+```diff
++ 2026 ── Application Engineer   @ LENSEC          · Azure DevOps Server · DevSecOps pipelines
++ 2025 ── Cloud Engineer         @ LEVANTAR        · Azure · Entra ID · M365 · GitHub Actions
+  2025 ── DevOps Intern          @ NTI             · RHEL · K8s · Helm · Fortify · SonarQube
+  2025 ── B.Sc. Communication & Electrical Engineering
+  2024 ── DevOps Intern          @ DEPI            · Terraform · Ansible · Prometheus · Grafana
+```
+
+<br/>
+
 <div align="center">
- 
-[![AWS SAA](https://img.shields.io/badge/AWS_Solutions_Architect_Associate-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=FF9900)](https://credly.com/users/3bdo7amouda)
-[![AWS CCP](https://img.shields.io/badge/AWS_Cloud_Practitioner-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white)](https://credly.com/users/3bdo7amouda)
-[![Oracle](https://img.shields.io/badge/Oracle_Certified_Foundation-F80000?style=for-the-badge&logo=oracle&logoColor=white)](https://credly.com/users/3bdo7amouda)
-[![DEPI](https://img.shields.io/badge/DEPI_DevOps_Graduate-0078D4?style=for-the-badge&logo=microsoft&logoColor=white)](#)
-[![CKA](https://img.shields.io/badge/CKA_In_Progress-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)](#)
-[![RH294](https://img.shields.io/badge/Red_Hat_RH294_Ansible-EE0000?style=for-the-badge&logo=red-hat&logoColor=white)](#)
-[![OpenShift](https://img.shields.io/badge/Red_Hat_OpenShift_Admin_I-EE0000?style=for-the-badge&logo=red-hat-open-shift&logoColor=white)](#)
- 
+
+<sub>Open to DevOps · Platform · Cloud roles — 🇸🇦 KSA · 🇦🇪 UAE · Remote</sub>
+
+<br/><br/>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:05070d,100:0b1220&height=3&section=footer" width="100%" alt=""/>
+
+<sub><code>exit 0</code></sub>
+
 </div>
- 
-![divider](https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif)
- 
-## 📡 DORA Metrics
- 
-<div align="center">
- 
-```
-┌─────────────────────────────────────────────────────────────────────┐
-│             DORA  METRICS  —  ELITE  PERFORMER                      │
-├──────────────────────────────────┬──────────────────────────────────┤
-│  Deployment Frequency            │  Multiple times / day   ELITE    │
-│  Lead Time for Changes           │  < 1 hour               ELITE    │
-│  Mean Time to Recovery           │  < 30 minutes           ELITE    │
-│  Change Failure Rate             │  < 2%                   ELITE    │
-├──────────────────────────────────┼──────────────────────────────────┤
-│  Infrastructure Uptime           │  99.9%                           │
-│  Automation Coverage             │  95%                             │
-│  Environments Managed            │  Dev · Stage · Prod              │
-│  Cloud Platforms                 │  AWS · Azure · Hybrid            │
-└──────────────────────────────────┴──────────────────────────────────┘
-```
- 
-</div>
- 
-![divider](https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif)
- 
-## 💼 Experience Timeline
- 
-```
-2025 Nov ──►  Cloud Engineer  (Full-time)
-              Azure · Microsoft 365 · Entra ID · SharePoint · Teams
-              AI-driven monitoring · Hybrid infrastructure management
- 
-2025 Sep ──►  Cloud DevOps Intern @ NTI
-              RHEL · Docker · Kubernetes · AWS · Jenkins · ArgoCD
-              Snyk · OWASP ZAP · Prometheus · Agile / Scrum
- 
-2025 Jun ──►  B.Sc. Graduated — Comm. & Electrical Engineering
- 
-2024 Aug ──►  DevOps Engineer Intern @ DEPI
-              CI/CD pipelines · Terraform · Ansible · Prometheus · Grafana
-              40% faster delivery · 50% less manual ops
-```
- 
-![divider](https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif)
- 
-## 🌍 Let's Build Something
- 
-<div align="center">
- 
-### Open to Roles In:
-`DevOps Engineering` &nbsp;·&nbsp; `Cloud Architecture` &nbsp;·&nbsp; `Platform Engineering` &nbsp;·&nbsp; `SRE`
- 
-🇸🇦 **Saudi Arabia** &nbsp;|&nbsp; 🇦🇪 **UAE** &nbsp;|&nbsp; 🇪🇬 **Egypt** &nbsp;|&nbsp; 🌐 **Remote**
- 
-<br>
- 
-[![LinkedIn](https://img.shields.io/badge/Let's_Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/3bdo7amouda)
-[![Email](https://img.shields.io/badge/Send_an_Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:abdelrahman.hamouda29@gmail.com)
-[![Portfolio](https://img.shields.io/badge/See_My_Work-00EAFF?style=for-the-badge&logo=google-chrome&logoColor=0d0d0d)](https://3bdo7amouda.github.io/Landing-Page/)
-[![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](tel:+201004624196)
- 
-<br>
- 
-> *"Infrastructure as Code is not just automation — it's the foundation of reliable systems."*
- 
-<br>
- 
-![Profile Views](https://komarev.com/ghpvc/?username=3bdo7amouda&label=Profile+Views&color=00eaff&style=for-the-badge)
- 
-</div>
- 
-![footer](https://capsule-render.vercel.app/api?type=waving&color=0:020010,40:0a0a2e,100:001a3d&height=140&section=footer&animation=fadeIn&fontColor=00eaff&fontSize=14&text=Thanks%20for%20visiting%20%E2%80%94%20Let%27s%20connect!&fontAlignY=65)
