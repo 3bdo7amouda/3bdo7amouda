@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 150" width="1000" height="150" role="img" aria-label="Certifications: AZ-400 Expert, AZ-104, AWS SOA-C03, SAA-C03, CLF-C02, Oracle OCI Foundations">
+  <defs>
+    <style>
+      .m{font-family:ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',monospace;font-size:10px;letter-spacing:1.4px;fill:#8089a0}
+      .c{font-family:'Segoe UI',Helvetica,Arial,sans-serif;font-size:23px;font-weight:600;fill:#e9edf6;letter-spacing:-.3px}
+      .n{font-family:'Segoe UI',Helvetica,Arial,sans-serif;font-size:12px;fill:#8089a0}
+    </style>
+    <clipPath id="k"><rect width="1000" height="150" rx="20"/></clipPath>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#5ef2ff"/><stop offset="1" stop-color="#8f7bff"/></linearGradient>
+    <linearGradient id="x" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5ef2ff" stop-opacity=".16"/><stop offset="1" stop-color="#8f7bff" stop-opacity=".16"/></linearGradient>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0b0d16"/><stop offset="1" stop-color="#05060b"/></linearGradient>
+    <linearGradient id="sw" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".07"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+  </defs>
+  <g clip-path="url(#k)">
+    <rect width="1000" height="150" fill="url(#bg)"/>
+    <rect width="167" height="150" fill="url(#x)"/>
+    <g stroke="#fff" stroke-opacity=".1"><path d="M167 0V150M333.5 0V150M500 0V150M666.5 0V150M833 0V150"/></g>
+    <rect x="-200" width="160" height="150" fill="url(#sw)" transform="skewX(-18)"><animate attributeName="x" values="-200;1200" dur="6s" repeatCount="indefinite"/></rect>
+
+    <text x="22" y="38" class="m" fill="#5ef2ff" style="fill:#5ef2ff">EXPERT</text><text x="146" y="38" text-anchor="end" class="m">'26</text>
+    <text x="22" y="86" class="c" fill="url(#g)" style="fill:url(#g)">AZ-400</text><text x="22" y="112" class="n">DevOps Engineer Expert</text>
+
+    <text x="189" y="38" class="m">MICROSOFT</text><text x="312" y="38" text-anchor="end" class="m">'26</text>
+    <text x="189" y="86" class="c">AZ-104</text><text x="189" y="112" class="n">Azure Administrator</text>
+
+    <text x="355" y="38" class="m">AWS</text><text x="479" y="38" text-anchor="end" class="m">'26</text>
+    <text x="355" y="86" class="c">SOA-C03</text><text x="355" y="112" class="n">CloudOps Administrator</text>
+
+    <text x="522" y="38" class="m">AWS</text><text x="645" y="38" text-anchor="end" class="m">'25</text>
+    <text x="522" y="86" class="c">SAA-C03</text><text x="522" y="112" class="n">Solutions Architect</text>
+
+    <text x="688" y="38" class="m">AWS</text><text x="812" y="38" text-anchor="end" class="m">'25</text>
+    <text x="688" y="86" class="c">CLF-C02</text><text x="688" y="112" class="n">Cloud Practitioner</text>
+
+    <text x="855" y="38" class="m">ORACLE</text><text x="978" y="38" text-anchor="end" class="m">'25</text>
+    <text x="855" y="86" class="c">OCI</text><text x="855" y="112" class="n">Foundations Associate</text>
+  </g>
+  <rect x=".5" y=".5" width="999" height="149" rx="20" fill="none" stroke="#fff" stroke-opacity=".12"/>
+</svg>
