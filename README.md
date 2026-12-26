@@ -61,8 +61,7 @@ Right now I'm an **Application Engineer at LENSEC**, where I set up the on-prem 
 <summary><b>Cloud Engineer</b> · LEVANTAR &nbsp;<sub><code>nov 2025 → jun 2026</code></sub></summary>
 <br/>
 
-- Ran Azure, Microsoft 365 and hybrid cloud infrastructure
-- Set up and enforced **Entra ID** identity and access policies
+- Held **Global Admin** for Microsoft 365, ran Azure and hybrid cloud, and secured access with **Entra ID** policies
 - Shipped web apps to **App Service** and VMs with **GitHub Actions**
 
 </details>
