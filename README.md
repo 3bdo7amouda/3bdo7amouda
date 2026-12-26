@@ -38,7 +38,7 @@ Right now I'm an **Application Engineer at LENSEC**, where I set up the on-prem 
 
 | | project | what it proves | built with |
 |:-:|:--|:--|:--|
-| ◆ | **[Cloud-Native DevSecOps Platform](https://github.com/3bdo7amouda/cloud-native-devops-platform)** | <sub>Microservices on AWS EKS, with infrastructure, platform and app each delivered by their own Azure DevOps pipeline and synced by Argo CD.</sub> | <sub>`terraform` `eks` `argo cd` `helm` `vault` `trivy` `datadog`</sub> |
+| ◆ | **[Cloud-Native DevSecOps Platform](https://github.com/3bdo7amouda/cloud-native-devops-platform)** | <sub>Built with a colleague. Microservices on AWS EKS, with infrastructure, platform and app each delivered by their own Azure DevOps pipeline and synced by Argo CD.</sub> | <sub>`terraform` `eks` `argo cd` `helm` `vault` `trivy` `datadog`</sub> |
 | ◇ | **[Ultimate CI/CD Blueprint](https://github.com/Khaled1771/TheUltimate-CI-CD)** | <sub>Team graduation project. I handled the AWS infrastructure with Terraform and helped with the Kubernetes deployments.</sub> | <sub>`jenkins` `nexus` `argo cd` `terraform` `ansible`</sub> |
 | ◇ | **[Jenkins → GitOps](https://github.com/3bdo7amouda/jenkins_demo)** | <sub>Spring Boot builds analysed by SonarQube and synced to Kubernetes.</sub> | <sub>`jenkins` `maven` `sonarqube` `argo cd`</sub> |
 | ◇ | **[Monitoring Stack as Code](https://github.com/3bdo7amouda/monitoring-stack)** | <sub>One Ansible run deploys metrics, dashboards and alerting.</sub> | <sub>`ansible` `prometheus` `grafana` `alertmanager`</sub> |
@@ -58,11 +58,12 @@ Right now I'm an **Application Engineer at LENSEC**, where I set up the on-prem 
 </details>
 
 <details>
-<summary><b>Cloud Engineer</b> · LEVANTAR &nbsp;<sub><code>nov 2025 → jun 2026</code></sub></summary>
+<summary><b>Cloud Engineer</b> · LEVANTAR, part-time &nbsp;<sub><code>nov 2025 → jun 2026</code></sub></summary>
 <br/>
 
-- Held **Global Admin** for Microsoft 365, ran Azure and hybrid cloud, and secured access with **Entra ID** policies
-- Shipped web apps to **App Service** and VMs with **GitHub Actions**
+- Held **Global Admin** for Microsoft 365, and managed accounts and devices with **Active Directory** and **Intune**
+- Ran hybrid cloud on **Azure**, with **Entra ID** policies that control who can reach each service
+- Hosted web apps on **App Service** and VMs, released them with **GitHub Actions**, and watched them in **Azure Monitor**
 
 </details>
 
